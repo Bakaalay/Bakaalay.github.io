@@ -76,7 +76,7 @@ nav .links a{color:var(--ink);text-decoration:none;font-size:15px;white-space:no
     <p class="lead" data-i="h2">Étudiant en Master 2 Informatique Décisionnelle (IDÉAL) à l'Université de Lorraine, je cherche un stage de fin d'études de 4 à 6 mois en Moselle, dans le Bas-Rhin ou au Luxembourg.</p>
     <div class="cta">
       <a class="btn main cvlink" href="cv.pdf" download data-i="h3">Télécharger mon CV</a>
-      <a class="btn" href="mailto:abdnaim04@gmail.com" data-i="h4">M'écrire</a>
+      <button class="btn" type="button" data-mail data-i="h4">M'écrire</button>
       <a class="btn" href="https://www.linkedin.com/in/abd-na%C3%AFm-oubaassine-498107349/" target="_blank" rel="noopener">LinkedIn</a>
     </div>
     <div class="facts">
@@ -229,11 +229,35 @@ footer{text-align:center;color:var(--mute);font-size:13px;padding:24px 16px 40px
   <h2 class="reveal" data-i="k1">Un stage Data ou IA à pourvoir ?</h2>
   <p data-i="k2">Je suis disponible à partir du 29 mars 2027 pour un stage de 4 à 6 mois, en Moselle, dans le Bas-Rhin ou au Luxembourg.</p>
   <div class="cta">
-    <a class="btn main" href="mailto:abdnaim04@gmail.com">abdnaim04@gmail.com</a>
+    <button class="btn main" type="button" data-mail>abdnaim04@gmail.com</button>
     <a class="btn" href="https://www.linkedin.com/in/abd-na%C3%AFm-oubaassine-498107349/" target="_blank" rel="noopener">LinkedIn</a>
     <a class="btn cvlink" href="cv.pdf" download data-i="k3">CV en PDF</a>
   </div>
 </section>
+<style>
+.mbox{position:fixed;inset:0;z-index:20;display:none;place-items:center;background:rgba(10,20,16,.45);padding:16px}
+.mbox.open{display:grid}
+.mcard{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:22px;padding:26px;max-width:440px;width:100%;box-shadow:0 30px 60px -20px rgba(0,0,0,.5);animation:pop .35s cubic-bezier(.2,.8,.2,1)}
+@keyframes pop{from{transform:perspective(800px) rotateX(-18deg) translateY(20px);opacity:0}to{transform:none;opacity:1}}
+.mcard h3{font-size:22px;margin-bottom:6px}
+.mcard .addr{font:600 18px Inter,sans-serif;background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:10px 14px;margin:12px 0 16px;overflow-wrap:anywhere;user-select:all}
+.mcard .row2{display:flex;flex-wrap:wrap;gap:8px}
+.mcard .x{float:right;border:0;background:transparent;font-size:26px;line-height:1;cursor:pointer;color:var(--mute);min-width:44px;min-height:44px;margin:-10px -10px 0 0}
+</style>
+<div class="mbox" id="mbox" role="dialog" aria-modal="true" aria-labelledby="mt">
+  <div class="mcard">
+    <button class="x" type="button" id="mclose" aria-label="Fermer">×</button>
+    <h3 id="mt" data-i="m1">M'écrire</h3>
+    <p style="margin:0;color:var(--mute)" data-i="m2">Choisissez votre messagerie, ou copiez mon adresse.</p>
+    <div class="addr">abdnaim04@gmail.com</div>
+    <div class="row2">
+      <button class="btn main" type="button" id="mcopy" data-i="m3">Copier l'adresse</button>
+      <a class="btn" target="_blank" rel="noopener" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=abdnaim04@gmail.com&amp;su=Stage%20Data%20et%20IA">Gmail</a>
+      <a class="btn" target="_blank" rel="noopener" href="https://outlook.live.com/mail/0/deeplink/compose?to=abdnaim04@gmail.com&amp;subject=Stage%20Data%20et%20IA">Outlook</a>
+      <a class="btn" href="mailto:abdnaim04@gmail.com" data-i="m4">Autre messagerie</a>
+    </div>
+  </div>
+</div>
 <footer data-i="ft">© 2026 Abd'Naïm Oubaassine · Site fait main, sans framework.</footer>
 
 <script>
@@ -260,7 +284,8 @@ const EN = {
   d0:"Education", d1:"Master's in Computer Science, IDÉAL track – University of Lorraine, Metz", d2:"Data Intelligence, Decision, Learning and Algorithms: machine learning, data analysis, decision support, optimisation.",
   d3:"Bachelor's in Computer Science – University of Lorraine, Metz", d4:"Programming (C, Java, Python), algorithms, databases, systems and networks.", d5:"PASS (health studies foundation year) – University of Lorraine, Nancy",
   k1:"A Data or AI internship to offer?", k2:"I am available from 29 March 2027 for a 4 to 6-month internship, in Moselle, Bas-Rhin (Strasbourg) or Luxembourg.", k3:"CV (PDF)",
-  ft:"© 2026 Abd'Naïm Oubaassine · Handmade website, no framework."
+  ft:"© 2026 Abd'Naïm Oubaassine · Handmade website, no framework.",
+  m1:"Email me", m2:"Pick your email service, or copy my address.", m3:"Copy address", m4:"Other email app"
 };
 const MSG = {
   fr:{turn:"À vous de jouer.", think:"L'IA réfléchit…", youcap:n=>`Vous capturez ${n} graine${n>1?"s":""}. L'IA réfléchit…`, aicap:n=>`L'IA capture ${n} graine${n>1?"s":""}. À vous.`, win:(a,b)=>`Bravo, vous avez battu mon IA ${a} à ${b} ! Parlons-en en entretien.`, lose:(a,b)=>`Mon IA gagne ${b} à ${a}. Une revanche ?`, draw:a=>`Égalité ${a} partout.`, lvl:"Niveau", lv:["facile","moyen","difficile"], mine:"Votre trou", ai:"Trou de l'IA", seeds:n=>`${n} graine${n>1?"s":""}`, title:"Abd'Naïm Oubaassine – Data et IA"},
@@ -385,6 +410,22 @@ if (!still && fine) {
 }
 const revealObs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); revealObs.unobserve(e.target); } }), {threshold: .12});
 document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
+
+// ---------- Fenêtre e-mail ----------
+const mbox = $('mbox');
+let lastFocus = null;
+function openMail() { lastFocus = document.activeElement; mbox.classList.add('open'); $('mcopy').focus(); }
+function closeMail() { mbox.classList.remove('open'); if (lastFocus) lastFocus.focus(); }
+document.querySelectorAll('[data-mail]').forEach(b => b.addEventListener('click', openMail));
+$('mclose').addEventListener('click', closeMail);
+mbox.addEventListener('click', e => { if (e.target === mbox) closeMail(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && mbox.classList.contains('open')) closeMail(); });
+$('mcopy').addEventListener('click', async () => {
+  const b = $('mcopy');
+  try { await navigator.clipboard.writeText('abdnaim04@gmail.com'); b.textContent = L === 'en' ? 'Copied ✓' : 'Copiée ✓'; }
+  catch (e) { b.textContent = L === 'en' ? 'Select the address above' : "Sélectionnez l'adresse ci-dessus"; }
+  setTimeout(() => { b.innerHTML = L === 'en' ? EN.m3 : FR.m3; }, 2000);
+});
 
 init();
 let saved = null; try { saved = localStorage.getItem("cv-lang"); } catch (e) {}
