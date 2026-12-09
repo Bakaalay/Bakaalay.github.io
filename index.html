@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abd'Naïm Oubaassine – Data et IA</title>
+<meta name="description" content="CV en ligne d'Abd'Naïm Oubaassine, étudiant en Master 2 Informatique Décisionnelle (IDÉAL) à Metz, à la recherche d'un stage de fin d'études en Data et IA de 4 à 6 mois à partir du 29 mars 2027. Online CV in French and English.">
+<meta property="og:title" content="Abd'Naïm Oubaassine – Data et IA">
+<meta property="og:description" content="Étudiant en M2 Informatique Décisionnelle. Stage Data et IA de 4 à 6 mois à partir du 29 mars 2027. Un CV qui se joue : affrontez mon IA d'Awélé.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident student portfolio, warm and precise, with depth.
+   IDEA: a carved Awélé board in 3D, the game his AI plays: the CV you can play.
+   PICTURE: a tilted 3D board that follows the pointer, seeds with real volume.
+   COLOUR and TYPE: ivory and forest ground, warm wood, seed ivory, one teal accent; Outfit + Inter.
+   LAYOUT: hero (title + 3D board), experience, projects as 3D tilt cards, skills, education, contact. */
+:root{color-scheme:light dark;--bg:light-dark(#f6f1e8,#10201b);--bg2:light-dark(#ece3d3,#162b24);--ink:light-dark(#17231f,#eef3ef);--mute:light-dark(#5d6762,#a9b8b1);--line:light-dark(#d9cdb8,#2a443b);--acc:light-dark(#0b7a6b,#4fd1b5);--card:light-dark(#fffaf2,#1b332b);--wood:#8a5a32;--wood2:#6f4524;--pit:#4a2d17;--seed:#f3e7cf}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,Inter,sans-serif;line-height:1.08;text-wrap:balance;margin:0}
+a{color:var(--acc)}
+.wrap{max-width:1180px;margin:auto;padding:0 max(5vw,16px)}
+.band{padding-top:clamp(56px,7vw,100px);padding-bottom:clamp(56px,7vw,100px)}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:10px 18px;border-radius:999px;border:1.5px solid var(--ink);color:var(--ink);text-decoration:none;font-weight:600;font-size:15px;background:transparent;cursor:pointer;font-family:inherit;transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px -8px rgba(0,0,0,.35)}
+.btn.main{background:var(--ink);color:var(--bg)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.reveal{opacity:0;transform:perspective(900px) rotateX(-14deg) translateY(26px);transform-origin:50% 0;transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 86%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:18px;height:62px}
+nav b{font-family:Outfit,Inter,sans-serif;font-size:19px;margin-right:auto}
+nav .links{display:flex;gap:18px}
+nav .links a{color:var(--ink);text-decoration:none;font-size:15px;white-space:nowrap}
+.lang{display:inline-flex;border:1.5px solid var(--ink);border-radius:999px;overflow:hidden;height:38px;flex:none}
+.lang button{border:0;background:transparent;color:var(--ink);font:600 14px Inter,sans-serif;padding:0 12px;cursor:pointer;min-width:44px}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+@media(max-width:860px){nav .links{display:none}}
+@media(max-width:420px){nav .cvbtn{display:none}}
+</style>
+<nav><div class="wrap"><b>A. Oubaassine</b>
+  <div class="links"><a href="#jeu" data-i="n1">L'IA Awélé</a><a href="#experience" data-i="n2">Expérience</a><a href="#projets" data-i="n3">Projets</a><a href="#competences" data-i="n4">Compétences</a><a href="#contact" data-i="n5">Contact</a></div>
+  <div class="lang" role="group" aria-label="Langue / Language"><button type="button" data-l="fr" aria-pressed="true">FR</button><button type="button" data-l="en" aria-pressed="false">EN</button></div>
+  <a class="btn main cvbtn cvlink" href="cv.pdf" download style="min-height:38px;padding:6px 14px" data-i="n6">CV PDF</a>
+</div></nav>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:center;padding-top:clamp(36px,6vw,72px);position:relative}
+.tag{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14px;color:var(--acc);border:1.5px solid var(--acc);border-radius:999px;padding:4px 12px;margin-bottom:18px}
+.tag::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--acc);animation:ping 2s infinite}
+@keyframes ping{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--acc) 60%,transparent)}100%{box-shadow:0 0 0 10px transparent}}
+.hero h1{font-size:clamp(40px,5.8vw,64px);font-weight:800;text-shadow:1px 1px 0 color-mix(in srgb,var(--acc) 55%,var(--bg)),2px 2px 0 color-mix(in srgb,var(--acc) 40%,var(--bg)),3px 3px 0 color-mix(in srgb,var(--acc) 25%,var(--bg)),6px 10px 18px rgba(0,0,0,.12)}
+.hero h1 .w{color:var(--acc)}
+.hero p.lead{font-size:18px;color:var(--mute);margin:18px 0 26px;max-width:46ch}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:28px}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px 14px;font-size:13.5px;color:var(--mute);transition:transform .3s,box-shadow .3s}
+.fact b{color:var(--ink);display:block;font:700 20px/1.2 Outfit,Inter,sans-serif;margin-bottom:2px}
+.fact:hover{transform:perspective(500px) rotateX(10deg) translateY(-4px);box-shadow:0 14px 24px -14px rgba(0,0,0,.4)}
+@media(max-width:900px){.hero{grid-template-columns:1fr}}
+@media(max-width:480px){.facts{grid-template-columns:1fr}}
+</style>
+<header class="wrap band hero" id="top">
+  <div>
+    <span class="tag" data-i="h0">Disponible le 29 mars 2027</span>
+    <h1 data-i="h1">Abd'Naïm Oubaassine, futur ingénieur <span class="w">Data et IA</span></h1>
+    <p class="lead" data-i="h2">Étudiant en Master 2 Informatique Décisionnelle (IDÉAL) à l'Université de Lorraine, je cherche un stage de fin d'études de 4 à 6 mois en Moselle, dans le Bas-Rhin ou au Luxembourg.</p>
+    <div class="cta">
+      <a class="btn main cvlink" href="cv.pdf" download data-i="h3">Télécharger mon CV</a>
+      <a class="btn" href="mailto:abdnaim04@gmail.com" data-i="h4">M'écrire</a>
+      <a class="btn" href="https://www.linkedin.com/in/abd-na%C3%AFm-oubaassine-498107349/" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <div class="facts">
+      <div class="fact"><b data-i="f1a">11 semaines</b><span data-i="f1b">de stage en IA et cybersécurité</span></div>
+      <div class="fact"><b data-i="f2a">5 projets</b><span data-i="f2b">IA, data et algorithmique</span></div>
+      <div class="fact"><b style="white-space:nowrap;font-size:18px">48 % → 55 %</b><span data-i="f3b">score de sécurité Active Directory</span></div>
+    </div>
+  </div>
+
+<style>
+.stage{perspective:1100px}
+.game{background:var(--bg2);border:1px solid var(--line);border-radius:24px;padding:clamp(16px,2.5vw,26px);transform-style:preserve-3d;transition:transform .25s ease-out;box-shadow:0 30px 60px -30px rgba(0,0,0,.35)}
+.game h2{font-size:22px}
+.game .sub{color:var(--mute);font-size:14.5px;margin:4px 0 16px}
+.board{transform:rotateX(16deg) translateZ(30px);transform-style:preserve-3d;background:linear-gradient(160deg,#a5744a,var(--wood) 45%,var(--wood2));border-radius:999px/46%;padding:clamp(12px,2.4vw,22px) clamp(18px,3.4vw,36px);box-shadow:inset 0 3px 0 rgba(255,255,255,.22),inset 0 -8px 16px rgba(0,0,0,.3),0 16px 0 -2px #4e2f16,0 34px 40px -14px rgba(0,0,0,.55);display:grid;grid-template-columns:auto 1fr auto;gap:clamp(8px,1.6vw,14px);align-items:center;position:relative}
+.board::after{content:"";position:absolute;inset:0;border-radius:inherit;background:repeating-linear-gradient(100deg,rgba(255,255,255,.04) 0 3px,transparent 3px 9px);pointer-events:none}
+.store{width:clamp(38px,6vw,54px);height:clamp(96px,15vw,132px);border-radius:999px;background:radial-gradient(ellipse at 50% 30%,#2f1b0b,var(--pit) 75%);box-shadow:inset 0 6px 12px rgba(0,0,0,.6),0 1px 0 rgba(255,255,255,.18);display:grid;place-items:center;color:var(--seed);font:700 clamp(16px,2.4vw,22px) Outfit,Inter,sans-serif}
+.rows{display:grid;gap:clamp(8px,1.6vw,14px)}
+.row{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(5px,1.2vw,12px)}
+.p{aspect-ratio:1;border-radius:50%;border:0;background:radial-gradient(circle at 50% 34%,#2f1b0b,var(--pit) 72%);box-shadow:inset 0 6px 10px rgba(0,0,0,.65),0 1px 0 rgba(255,255,255,.18);position:relative;padding:0;cursor:default;color:var(--seed);transition:transform .18s}
+.p .n{position:absolute;right:-2px;bottom:-4px;font:700 11px Inter,sans-serif;background:#2b1a0c;color:var(--seed);border-radius:999px;padding:1px 6px}
+.p svg{width:100%;height:100%}
+.p.mine.ok{cursor:pointer;box-shadow:inset 0 6px 10px rgba(0,0,0,.65),0 0 0 2px var(--seed)}
+.p.mine.ok:hover{transform:translateZ(14px) scale(1.06)}
+.p.last{box-shadow:inset 0 6px 10px rgba(0,0,0,.65),0 0 0 3px #4fd1b5}
+.status{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:20px;font-size:15px;flex-wrap:wrap}
+.status .msg{font-weight:600}
+.lbl{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin:14px 6px 0}
+.small{min-height:40px!important;padding:6px 14px!important}
+</style>
+  <div class="stage">
+  <section class="game" id="jeu" aria-labelledby="jeu-t">
+    <h2 id="jeu-t" data-i="g1">Affrontez mon IA d'Awélé</h2>
+    <p class="sub" data-i="g2">Mon projet d'IA, en version jouable. Cliquez sur un de vos trous (en bas) pour semer. Premier à 25 graines.</p>
+    <div class="board" id="board">
+      <div class="store" id="sAI">0</div>
+      <div class="rows"><div class="row" id="rAI"></div><div class="row" id="rMe"></div></div>
+      <div class="store" id="sMe">0</div>
+    </div>
+    <div class="lbl"><span><span data-i="g3">IA</span> : <b id="lAI">0</b></span><span><span data-i="g4">Vous</span> : <b id="lMe">0</b></span></div>
+    <div class="status"><span class="msg" id="msg" aria-live="polite"></span>
+      <span style="display:flex;gap:8px;flex-wrap:wrap"><button class="btn small" id="lvl" type="button">Niveau : moyen</button><button class="btn small" id="reset" type="button" data-i="g5">Rejouer</button></span></div>
+  </section>
+  </div>
+</header>
+
+<style>
+.sec h2{font-size:clamp(32px,4.2vw,46px);margin-bottom:30px}
+.sec h2::after{content:"";display:block;width:56px;height:5px;border-radius:5px;background:var(--acc);margin-top:12px}
+.job{display:grid;grid-template-columns:220px minmax(0,1fr);gap:24px;padding:28px;margin-bottom:16px;background:var(--card);border:1px solid var(--line);border-radius:20px;box-shadow:0 18px 40px -28px rgba(0,0,0,.4)}
+.job .when{color:var(--mute);font-size:15px}
+.job h3{font-size:22px;margin-bottom:10px}
+.job ul{margin:0;padding-left:20px}.job li{margin:6px 0}
+.num{color:var(--acc);font-weight:600}
+@media(max-width:700px){.job{grid-template-columns:1fr;gap:6px;padding:20px}}
+</style>
+<section class="wrap band sec" id="experience">
+  <h2 class="reveal" data-i="e0">Expérience</h2>
+  <div class="job reveal">
+    <div class="when" data-i="e1">Avril – juin 2025<br>11 semaines · Strasbourg</div>
+    <div>
+      <h3 data-i="e2">Stagiaire en IA et cybersécurité – ADEUS</h3>
+      <ul data-i="e3">
+        <li>Déploiement et test d'une <b>IA générative locale</b> (LLM Mistral, Ollama, Open WebUI) pour une agence d'une <span class="num">soixantaine de personnes</span>, dans le respect du RGPD.</li>
+        <li>Structuration des métadonnées des documents en <b>JSON</b> pour améliorer la pertinence des réponses du modèle.</li>
+        <li>Audit de l'Active Directory avec Purple Knight : <span class="num">48 règles non conformes</span> identifiées, <span class="num">2 failles critiques</span> corrigées, score passé de <span class="num">48 % à 55 %</span>.</li>
+        <li>Sensibilisation du personnel aux cyberattaques (affiche anti-smishing, fiches réflexes), installation de postes via GPO et support utilisateurs.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="job reveal">
+    <div class="when">2021 – 2024</div>
+    <div><h3 data-i="e4">Jobs étudiants</h3><p style="margin:0" data-i="e5">Amazon, Fonderie Lorraine (contrôle qualité), McDonald's (équipier).</p></div>
+  </div>
+</section>
+
+<style>
+#projets{background:var(--bg2)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;perspective:1000px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;position:relative;transform-style:preserve-3d;transition:transform .2s ease-out,box-shadow .2s,opacity .8s;box-shadow:0 14px 30px -22px rgba(0,0,0,.45);overflow:hidden}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at var(--gx,50%) var(--gy,0%),rgba(255,255,255,.35),transparent 45%);opacity:0;transition:opacity .2s;pointer-events:none}
+.card:hover::before{opacity:1}
+.card .y{font-size:13px;color:var(--mute)}
+.card h3{font-size:20px;margin:6px 0 10px}
+.card p{margin:0 0 14px;font-size:15.5px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:13px;padding:3px 10px;border-radius:999px;background:var(--bg2);border:1px solid var(--line)}
+.card.star{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc),0 18px 36px -22px rgba(0,0,0,.5)}
+.card .play{display:inline-block;margin-top:12px;font-weight:600;font-size:14px}
+</style>
+<section class="band sec" id="projets"><div class="wrap">
+  <h2 class="reveal" data-i="p0">Projets</h2>
+  <div class="cards">
+    <article class="card star tilt reveal"><span class="y" data-i="p1y">2026 · à tester plus haut</span><h3 data-i="p1t">Agent d'IA pour le jeu Awélé</h3><p data-i="p1d">Analyse de données de parties et modèle de décision pour un agent qui joue à l'Awélé.</p><div class="chips"><span class="chip" data-i="c0">IA</span><span class="chip">Minimax</span><span class="chip" data-i="c1">Analyse de données</span></div><a class="play" href="#jeu" data-i="p1a">Jouer contre lui →</a></article>
+    <article class="card tilt reveal"><span class="y">2024</span><h3 data-i="p2t">IA pour l'analyse médicale</h3><p data-i="p2d">Algorithmes d'IA sur des données de spectroscopie RMN HRMAS (sondes marquées au 13C) pour étudier le métabolisme tumoral.</p><div class="chips"><span class="chip">Python</span><span class="chip" data-i="c2">Données biologiques</span><span class="chip">Machine learning</span></div></article>
+    <article class="card tilt reveal"><span class="y">2025</span><h3 data-i="p3t">Optimisation de tournées de livraison</h3><p data-i="p3d">Application client-serveur en équipe, avec un réseau routier modélisé en graphe pondéré.</p><div class="chips"><span class="chip">Java</span><span class="chip" data-i="c3">Graphes</span><span class="chip" data-i="c4">Optimisation</span></div></article>
+    <article class="card tilt reveal"><span class="y">2024</span><h3 data-i="p4t">Base de données Oracle</h3><p data-i="p4d">Interface PL/SQL pour une base de location de véhicules : tables, transactions et optimisation des requêtes.</p><div class="chips"><span class="chip">SQL</span><span class="chip">PL/SQL</span><span class="chip">Oracle</span></div></article>
+    <article class="card tilt reveal"><span class="y">2024</span><h3 data-i="p5t">Simulation d'algorithme</h3><p data-i="p5d">Plus court chemin dans un graphe, avec une interface graphique interactive, sous Linux et Git.</p><div class="chips"><span class="chip" data-i="c5">Algorithmique</span><span class="chip">Git</span><span class="chip">Linux</span></div></article>
+  </div>
+</div></section>
+
+<style>
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.sk{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.sk h3{font-size:18px;margin-bottom:12px}
+.lv{display:grid;gap:9px}
+.lv div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;font-size:14.5px}
+.lv i{grid-column:1/-1;height:7px;border-radius:7px;background:var(--bg2);overflow:hidden;display:block}
+.lv i::after{content:"";display:block;height:100%;width:var(--w);background:linear-gradient(90deg,var(--acc),color-mix(in srgb,var(--acc) 55%,#f3e7cf));border-radius:7px}
+.lv b{font-weight:600;color:var(--acc);white-space:nowrap}
+</style>
+<section class="wrap band sec" id="competences">
+  <h2 class="reveal" data-i="s0">Compétences</h2>
+  <div class="skills">
+    <div class="sk reveal"><h3 data-i="s1">Data et IA</h3><div class="chips"><span class="chip" data-i="c1b">Analyse de données</span><span class="chip">Machine learning</span><span class="chip">LLM</span><span class="chip">Ollama</span><span class="chip">Open WebUI</span><span class="chip">Data visualisation</span></div></div>
+    <div class="sk reveal"><h3 data-i="s2">Langages</h3><div class="chips"><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">PL/SQL</span><span class="chip">R</span><span class="chip">Java</span><span class="chip">C</span><span class="chip">C++</span><span class="chip">Shell</span></div></div>
+    <div class="sk reveal"><h3 data-i="s3">Web et outils</h3><div class="chips"><span class="chip">JavaScript</span><span class="chip">Angular</span><span class="chip">PHP</span><span class="chip">HTML/CSS</span><span class="chip">Git</span><span class="chip">Oracle SQL Developer</span></div></div>
+    <div class="sk reveal"><h3 data-i="s4">Systèmes et sécurité</h3><div class="chips"><span class="chip">Linux</span><span class="chip">Windows</span><span class="chip">Active Directory</span><span class="chip">GPO</span><span class="chip">TCP/IP</span><span class="chip" data-i="c6">RGPD</span></div></div>
+    <div class="sk reveal"><h3 data-i="s5">Langues</h3><div class="lv">
+      <div><span data-i="l1">Français</span><b data-i="l1b">Langue maternelle (C2)</b><i style="--w:100%"></i></div>
+      <div><span data-i="l2">Arabe</span><b>C1</b><i style="--w:83%"></i></div>
+      <div><span data-i="l3">Anglais</span><b>B1</b><i style="--w:50%"></i></div>
+      <div><span data-i="l4">Espagnol</span><b>A2</b><i style="--w:33%"></i></div>
+      <div><span data-i="l5">Allemand</span><b>A2</b><i style="--w:33%"></i></div>
+    </div></div>
+  </div>
+</section>
+
+<style>
+#formation{background:var(--bg2)}
+.edu{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px;padding:22px 24px;margin-bottom:14px;background:var(--card);border:1px solid var(--line);border-radius:18px}
+.edu .when{color:var(--mute)}.edu h3{font-size:20px}.edu p{margin:6px 0 0;color:var(--mute)}
+@media(max-width:700px){.edu{grid-template-columns:1fr;gap:4px}}
+</style>
+<section class="band sec" id="formation"><div class="wrap">
+  <h2 class="reveal" data-i="d0">Formation</h2>
+  <div class="edu reveal"><div class="when">2025 – 2027</div><div><h3 data-i="d1">Master Informatique, parcours IDÉAL – Université de Lorraine, Metz</h3><p data-i="d2">Intelligence des Données, Décision, Apprentissage et Algorithmique : apprentissage automatique, analyse de données, aide à la décision, optimisation.</p></div></div>
+  <div class="edu reveal"><div class="when">2021 – 2025</div><div><h3 data-i="d3">Licence Informatique – Université de Lorraine, Metz</h3><p data-i="d4">Programmation (C, Java, Python), algorithmique, bases de données, systèmes et réseaux.</p></div></div>
+  <div class="edu reveal"><div class="when">2020 – 2021</div><div><h3 data-i="d5">PASS (Parcours Accès Spécifique Santé) – Université de Lorraine, Nancy</h3></div></div>
+</div></section>
+
+<style>
+.contact{text-align:center}
+.contact h2{font-size:clamp(32px,4.6vw,50px);margin-bottom:14px}
+.contact p{color:var(--mute);margin:0 auto 26px;max-width:52ch}
+.contact .cta{justify-content:center}
+footer{text-align:center;color:var(--mute);font-size:13px;padding:24px 16px 40px}
+</style>
+<section class="wrap band contact" id="contact">
+  <h2 class="reveal" data-i="k1">Un stage Data ou IA à pourvoir ?</h2>
+  <p data-i="k2">Je suis disponible à partir du 29 mars 2027 pour un stage de 4 à 6 mois, en Moselle, dans le Bas-Rhin ou au Luxembourg.</p>
+  <div class="cta">
+    <a class="btn main" href="mailto:abdnaim04@gmail.com">abdnaim04@gmail.com</a>
+    <a class="btn" href="https://www.linkedin.com/in/abd-na%C3%AFm-oubaassine-498107349/" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="btn cvlink" href="cv.pdf" download data-i="k3">CV en PDF</a>
+  </div>
+</section>
+<footer data-i="ft">© 2026 Abd'Naïm Oubaassine · Site fait main, sans framework.</footer>
+
+<script>
+{
+const EN = {
+  n1:"Awélé AI", n2:"Experience", n3:"Projects", n4:"Skills", n5:"Contact", n6:"CV (PDF)",
+  h0:"Available from 29 March 2027",
+  h1:"Abd'Naïm Oubaassine, future <span class=\"w\">Data &amp; AI</span> engineer",
+  h2:"Master's student in Business Intelligence (IDÉAL) at the University of Lorraine, looking for a 4 to 6-month end-of-studies internship in Moselle, Bas-Rhin (Strasbourg) or Luxembourg.",
+  h3:"Download my CV", h4:"Email me",
+  f1a:"11 weeks", f1b:"internship in AI and cybersecurity", f2a:"5 projects", f2b:"AI, data and algorithms", f3b:"Active Directory security score",
+  g1:"Play against my Awélé AI", g2:"My AI project, playable. Click one of your pits (bottom row) to sow. First to 25 seeds wins.", g3:"AI", g4:"You", g5:"Play again",
+  e0:"Experience", e1:"April – June 2025<br>11 weeks · Strasbourg", e2:"AI &amp; Cybersecurity Intern – ADEUS",
+  e3:"<li>Deployed and tested a <b>local generative AI</b> solution (Mistral LLM, Ollama, Open WebUI) for an agency of <span class=\"num\">about 60 people</span>, in compliance with GDPR.</li><li>Structured document metadata in <b>JSON</b> to improve the relevance of the model's answers.</li><li>Audited Active Directory with Purple Knight: <span class=\"num\">48 non-compliant rules</span> found, <span class=\"num\">2 critical vulnerabilities</span> fixed, score raised from <span class=\"num\">48% to 55%</span>.</li><li>Raised staff awareness of cyberattacks (anti-smishing poster, incident response sheets), deployed workstations via GPO and provided user support.</li>",
+  e4:"Student jobs", e5:"Amazon, Fonderie Lorraine (quality control), McDonald's (crew member).",
+  p0:"Projects", p1y:"2026 · try it above", p1t:"AI agent for the game of Awélé", p1d:"Game data analysis and a decision model for an agent that plays Awélé (oware).", p1a:"Play against it →",
+  p2t:"AI for medical analysis", p2d:"AI algorithms on HRMAS NMR spectroscopy data (13C-labelled probes) to study tumour metabolism.",
+  p3t:"Delivery route optimisation", p3d:"Team-built client-server application, with the road network modelled as a weighted graph.",
+  p4t:"Oracle database", p4d:"PL/SQL interface for a vehicle rental database: tables, transactions and query optimisation.",
+  p5t:"Algorithm simulation", p5d:"Shortest path in a graph, with an interactive graphical interface, on Linux with Git.",
+  c0:"AI", c1:"Data analysis", c1b:"Data analysis", c2:"Biological data", c3:"Graphs", c4:"Optimisation", c5:"Algorithms", c6:"GDPR",
+  s0:"Skills", s1:"Data &amp; AI", s2:"Programming", s3:"Web &amp; tools", s4:"Systems &amp; security", s5:"Languages",
+  l1:"French", l1b:"Native (C2)", l2:"Arabic", l3:"English", l4:"Spanish", l5:"German",
+  d0:"Education", d1:"Master's in Computer Science, IDÉAL track – University of Lorraine, Metz", d2:"Data Intelligence, Decision, Learning and Algorithms: machine learning, data analysis, decision support, optimisation.",
+  d3:"Bachelor's in Computer Science – University of Lorraine, Metz", d4:"Programming (C, Java, Python), algorithms, databases, systems and networks.", d5:"PASS (health studies foundation year) – University of Lorraine, Nancy",
+  k1:"A Data or AI internship to offer?", k2:"I am available from 29 March 2027 for a 4 to 6-month internship, in Moselle, Bas-Rhin (Strasbourg) or Luxembourg.", k3:"CV (PDF)",
+  ft:"© 2026 Abd'Naïm Oubaassine · Handmade website, no framework."
+};
+const MSG = {
+  fr:{turn:"À vous de jouer.", think:"L'IA réfléchit…", youcap:n=>`Vous capturez ${n} graine${n>1?"s":""}. L'IA réfléchit…`, aicap:n=>`L'IA capture ${n} graine${n>1?"s":""}. À vous.`, win:(a,b)=>`Bravo, vous avez battu mon IA ${a} à ${b} ! Parlons-en en entretien.`, lose:(a,b)=>`Mon IA gagne ${b} à ${a}. Une revanche ?`, draw:a=>`Égalité ${a} partout.`, lvl:"Niveau", lv:["facile","moyen","difficile"], mine:"Votre trou", ai:"Trou de l'IA", seeds:n=>`${n} graine${n>1?"s":""}`, title:"Abd'Naïm Oubaassine – Data et IA"},
+  en:{turn:"Your turn.", think:"The AI is thinking…", youcap:n=>`You capture ${n} seed${n>1?"s":""}. The AI is thinking…`, aicap:n=>`The AI captures ${n} seed${n>1?"s":""}. Your turn.`, win:(a,b)=>`Well done, you beat my AI ${a} to ${b}! Let's talk about it in an interview.`, lose:(a,b)=>`My AI wins ${b} to ${a}. Rematch?`, draw:a=>`Draw, ${a} each.`, lvl:"Level", lv:["easy","medium","hard"], mine:"Your pit", ai:"AI pit", seeds:n=>`${n} seed${n>1?"s":""}`, title:"Abd'Naïm Oubaassine – Data & AI"}
+};
+const $ = id => document.getElementById(id);
+const FR = {};
+document.querySelectorAll('[data-i]').forEach(el => { FR[el.dataset.i] = el.innerHTML; });
+let L = "fr", lastMsg = ["turn"];
+let B, S, turn, over, lastPit = -1, depth = 5, li = 1;
+const DEP = [3,5,7];
+
+function say(key, ...a) { lastMsg = [key, ...a]; const v = MSG[L][key]; $('msg').textContent = typeof v === "function" ? v(...a) : v; }
+
+function setLang(l) {
+  L = l;
+  document.documentElement.lang = l;
+  document.title = MSG[l].title;
+  document.querySelectorAll('[data-i]').forEach(el => { const k = el.dataset.i; el.innerHTML = (l === "en" && EN[k]) ? EN[k] : FR[k]; });
+  document.querySelectorAll('.cvlink').forEach(a => a.setAttribute('href', l === "en" ? "cv-en.pdf" : "cv.pdf"));
+  document.querySelectorAll('.lang button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.l === l)));
+  $('lvl').textContent = MSG[l].lvl + " : " + MSG[l].lv[li];
+  say(...lastMsg); render();
+  try { localStorage.setItem("cv-lang", l); } catch (e) {}
+}
+document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.l)));
+
+// ---------- Awélé (règles abapa) ----------
+function init() { B = Array(12).fill(4); S = [0,0]; turn = 0; over = false; lastPit = -1; render(); say("turn"); }
+function seedsSVG(n) {
+  const k = Math.min(n, 14); let s = '<svg viewBox="0 0 100 100" aria-hidden="true"><defs><radialGradient id="sd" cx="35%" cy="30%"><stop offset="0" stop-color="#fffaf0"/><stop offset=".6" stop-color="#f0e0c0"/><stop offset="1" stop-color="#bfa57a"/></radialGradient></defs>';
+  for (let i = 0; i < k; i++) {
+    const a = i * 2.39996, r = 9 + 26 * Math.sqrt(i / Math.max(k, 1));
+    const x = (50 + Math.cos(a) * r).toFixed(1), y = (50 + Math.sin(a) * r).toFixed(1);
+    s += `<ellipse cx="${x}" cy="${(+y + 2.2).toFixed(1)}" rx="8" ry="6" fill="rgba(0,0,0,.35)"/><ellipse cx="${x}" cy="${y}" rx="8" ry="6.4" fill="url(#sd)" transform="rotate(${(i * 47) % 180} ${x} ${y})"/>`;
+  }
+  return s + '</svg>';
+}
+function sow(b, s, p, who) {
+  b = b.slice(); s = s.slice();
+  let n = b[p]; b[p] = 0; let i = p;
+  while (n > 0) { i = (i + 1) % 12; if (i === p) continue; b[i]++; n--; }
+  const opp = who === 0 ? [6,11] : [0,5];
+  let j = i, cap = 0; const t = b.slice();
+  while (j >= opp[0] && j <= opp[1] && (t[j] === 2 || t[j] === 3)) { cap += t[j]; t[j] = 0; j--; }
+  const left = t.slice(opp[0], opp[1] + 1).reduce((x, y) => x + y, 0);
+  if (cap > 0 && left > 0) { b = t; s[who] += cap; }
+  return [b, s, i];
+}
+function legal(b, who) {
+  const mine = who === 0 ? [0,1,2,3,4,5] : [6,7,8,9,10,11];
+  const oppSum = (who === 0 ? b.slice(6) : b.slice(0, 6)).reduce((x, y) => x + y, 0);
+  let ms = mine.filter(p => b[p] > 0);
+  if (oppSum === 0) ms = ms.filter(p => sow(b, [0,0], p, who)[0].slice(who === 0 ? 6 : 0, who === 0 ? 12 : 6).some(v => v > 0));
+  return ms;
+}
+function finish(b, s) { s = s.slice(); s[0] += b.slice(0,6).reduce((x,y)=>x+y,0); s[1] += b.slice(6).reduce((x,y)=>x+y,0); return s; }
+function search(b, s, who, d, a, be) {
+  if (s[1] >= 25) return 1000 + d; if (s[0] >= 25) return -1000 - d;
+  const ms = legal(b, who);
+  if (!ms.length) { const f = finish(b, s); return (f[1] - f[0]) * 10; }
+  if (d === 0) return (s[1] - s[0]) * 10 + (b.slice(6).reduce((x,y)=>x+y,0) - b.slice(0,6).reduce((x,y)=>x+y,0)) * 0.3;
+  if (who === 1) { let v = -1e9; for (const m of ms) { const [nb, ns] = sow(b, s, m, 1); v = Math.max(v, search(nb, ns, 0, d - 1, a, be)); a = Math.max(a, v); if (a >= be) break; } return v; }
+  let v = 1e9; for (const m of ms) { const [nb, ns] = sow(b, s, m, 0); v = Math.min(v, search(nb, ns, 1, d - 1, a, be)); be = Math.min(be, v); if (a >= be) break; } return v;
+}
+function aiMove() {
+  const ms = legal(B, 1); let best = ms[0], bv = -1e9;
+  for (const m of ms) { const [nb, ns] = sow(B, S, m, 1); const v = search(nb, ns, 0, depth - 1, -1e9, 1e9) + Math.random() * 0.01; if (v > bv) { bv = v; best = m; } }
+  return best;
+}
+function check() {
+  if (S[0] >= 25 || S[1] >= 25 || !legal(B, turn).length) {
+    if (!legal(B, turn).length && S[0] < 25 && S[1] < 25) { S = finish(B, S); B = Array(12).fill(0); }
+    over = true; render();
+    say(S[0] > S[1] ? "win" : S[0] < S[1] ? "lose" : "draw", S[0], S[1]);
+    return true;
+  }
+  return false;
+}
+function play(p) {
+  if (over || turn !== 0 || !legal(B, 0).includes(p)) return;
+  const before = S[0]; [B, S, lastPit] = sow(B, S, p, 0); turn = 1; render();
+  if (S[0] > before) say("youcap", S[0] - before); else say("think");
+  if (check()) return;
+  setTimeout(() => {
+    const m = aiMove(), b4 = S[1]; [B, S, lastPit] = sow(B, S, m, 1); turn = 0; render();
+    if (check()) return;
+    if (S[1] > b4) say("aicap", S[1] - b4); else say("turn");
+  }, 450);
+}
+function render() {
+  if (!B) return;
+  const M = MSG[L], ok = turn === 0 && !over ? legal(B, 0) : [];
+  const pit = (i, mine) => `<button class="p${mine ? " mine" : ""}${ok.includes(i) ? " ok" : ""}${i === lastPit ? " last" : ""}" ${mine ? `data-p="${i}"` : 'tabindex="-1"'} aria-label="${mine ? M.mine : M.ai} ${mine ? i + 1 : 12 - i}, ${M.seeds(B[i])}"${mine && !ok.includes(i) ? " disabled" : ""}>${seedsSVG(B[i])}<span class="n">${B[i]}</span></button>`;
+  $('rAI').innerHTML = [11,10,9,8,7,6].map(i => pit(i, false)).join('');
+  $('rMe').innerHTML = [0,1,2,3,4,5].map(i => pit(i, true)).join('');
+  $('sAI').textContent = S[1]; $('sMe').textContent = S[0]; $('lAI').textContent = S[1]; $('lMe').textContent = S[0];
+}
+$('rMe').addEventListener('pointerdown', e => { if (e.button !== 0) return; const b = e.target.closest('[data-p]'); if (b) play(+b.dataset.p); });
+$('rMe').addEventListener('click', e => { if (e.detail !== 0) return; const b = e.target.closest('[data-p]'); if (b) play(+b.dataset.p); });
+$('reset').addEventListener('click', init);
+$('lvl').addEventListener('click', () => { li = (li + 1) % 3; depth = DEP[li]; $('lvl').textContent = MSG[L].lvl + " : " + MSG[L].lv[li]; init(); });
+
+// ---------- Effets 3D ----------
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
+if (!still && fine) {
+  const game = document.querySelector('.game'), stage = document.querySelector('.stage');
+  stage.addEventListener('pointermove', e => {
+    const r = stage.getBoundingClientRect(), x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+    game.style.transform = `rotateY(${x * 10}deg) rotateX(${-y * 8}deg)`;
+  });
+  stage.addEventListener('pointerleave', () => { game.style.transform = ""; });
+  document.querySelectorAll('.tilt').forEach(c => {
+    c.addEventListener('pointermove', e => {
+      const r = c.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+      c.style.transform = `perspective(900px) rotateY(${(x - .5) * 14}deg) rotateX(${(.5 - y) * 12}deg) translateZ(6px)`;
+      c.style.setProperty('--gx', x * 100 + '%'); c.style.setProperty('--gy', y * 100 + '%');
+    });
+    c.addEventListener('pointerleave', () => { c.style.transform = ""; });
+  });
+}
+const revealObs = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); revealObs.unobserve(e.target); } }), {threshold: .12});
+document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
+
+init();
+let saved = null; try { saved = localStorage.getItem("cv-lang"); } catch (e) {}
+setLang(saved === "en" || (!saved && (navigator.language || "").toLowerCase().startsWith("en")) ? "en" : "fr");
+}
+</script>
+</body>
+</html>
